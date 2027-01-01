@@ -1,0 +1,406 @@
+{
+ "horizonMonths": 12,
+ "heldOut": {
+  "inside": 50,
+  "of": 62
+ },
+ "wells": [
+  {
+   "well": "15/9-F-1 C",
+   "checks": [
+    {
+     "cutoff": "2015-05",
+     "miss": -0.153,
+     "flatMiss": 0.752,
+     "inside": true
+    }
+   ]
+  },
+  {
+   "well": "15/9-F-11",
+   "checks": [
+    {
+     "cutoff": "2014-07",
+     "miss": -0.23,
+     "flatMiss": -0.006,
+     "inside": true
+    },
+    {
+     "cutoff": "2014-10",
+     "miss": -0.227,
+     "flatMiss": -0.14,
+     "inside": true
+    },
+    {
+     "cutoff": "2015-01",
+     "miss": -0.658,
+     "flatMiss": -0.407,
+     "inside": false
+    },
+    {
+     "cutoff": "2015-04",
+     "miss": -0.42,
+     "flatMiss": -0.116,
+     "inside": true
+    },
+    {
+     "cutoff": "2015-07",
+     "miss": 0.636,
+     "flatMiss": 0.885,
+     "inside": false
+    },
+    {
+     "cutoff": "2015-10",
+     "miss": -0.176,
+     "flatMiss": 0.606,
+     "inside": true
+    }
+   ]
+  },
+  {
+   "well": "15/9-F-12",
+   "checks": [
+    {
+     "cutoff": "2009-02",
+     "miss": 0.169,
+     "flatMiss": 0.228,
+     "inside": true
+    },
+    {
+     "cutoff": "2009-05",
+     "miss": 0.17,
+     "flatMiss": 0.014,
+     "inside": true
+    },
+    {
+     "cutoff": "2009-08",
+     "miss": -0.099,
+     "flatMiss": 0.191,
+     "inside": true
+    },
+    {
+     "cutoff": "2009-11",
+     "miss": 0.168,
+     "flatMiss": 0.222,
+     "inside": true
+    },
+    {
+     "cutoff": "2010-02",
+     "miss": 0.88,
+     "flatMiss": 1.308,
+     "inside": false
+    },
+    {
+     "cutoff": "2010-05",
+     "miss": 1.03,
+     "flatMiss": 0.997,
+     "inside": false
+    },
+    {
+     "cutoff": "2010-08",
+     "miss": 0.868,
+     "flatMiss": 0.902,
+     "inside": false
+    },
+    {
+     "cutoff": "2010-11",
+     "miss": 0.505,
+     "flatMiss": 0.364,
+     "inside": true
+    },
+    {
+     "cutoff": "2011-02",
+     "miss": 0.286,
+     "flatMiss": 0.717,
+     "inside": true
+    },
+    {
+     "cutoff": "2011-05",
+     "miss": 0.008,
+     "flatMiss": 0.455,
+     "inside": true
+    },
+    {
+     "cutoff": "2011-08",
+     "miss": -0.238,
+     "flatMiss": 0.025,
+     "inside": true
+    },
+    {
+     "cutoff": "2011-11",
+     "miss": 0.051,
+     "flatMiss": 0.372,
+     "inside": true
+    },
+    {
+     "cutoff": "2012-02",
+     "miss": -0.06,
+     "flatMiss": 0.033,
+     "inside": true
+    },
+    {
+     "cutoff": "2012-05",
+     "miss": 0.175,
+     "flatMiss": 0.73,
+     "inside": true
+    },
+    {
+     "cutoff": "2012-08",
+     "miss": 0.214,
+     "flatMiss": 0.652,
+     "inside": true
+    },
+    {
+     "cutoff": "2012-11",
+     "miss": 0.058,
+     "flatMiss": -0.256,
+     "inside": true
+    },
+    {
+     "cutoff": "2013-02",
+     "miss": 0.201,
+     "flatMiss": 0.678,
+     "inside": true
+    },
+    {
+     "cutoff": "2013-05",
+     "miss": 0.093,
+     "flatMiss": 0.218,
+     "inside": true
+    },
+    {
+     "cutoff": "2013-08",
+     "miss": 0.318,
+     "flatMiss": 0.874,
+     "inside": true
+    },
+    {
+     "cutoff": "2013-11",
+     "miss": 0.491,
+     "flatMiss": 0.929,
+     "inside": false
+    },
+    {
+     "cutoff": "2014-02",
+     "miss": -0.106,
+     "flatMiss": -0.022,
+     "inside": true
+    },
+    {
+     "cutoff": "2014-05",
+     "miss": -0.502,
+     "flatMiss": -0.365,
+     "inside": false
+    },
+    {
+     "cutoff": "2014-08",
+     "miss": -0.74,
+     "flatMiss": -0.629,
+     "inside": false
+    },
+    {
+     "cutoff": "2014-11",
+     "miss": -0.805,
+     "flatMiss": -0.673,
+     "inside": false
+    },
+    {
+     "cutoff": "2015-02",
+     "miss": -0.744,
+     "flatMiss": -0.343,
+     "inside": false
+    },
+    {
+     "cutoff": "2015-05",
+     "miss": 0.022,
+     "flatMiss": 0.604,
+     "inside": true
+    },
+    {
+     "cutoff": "2015-08",
+     "miss": 0.402,
+     "flatMiss": 1.091,
+     "inside": false
+    }
+   ]
+  },
+  {
+   "well": "15/9-F-14",
+   "checks": [
+    {
+     "cutoff": "2009-07",
+     "miss": 0.029,
+     "flatMiss": 0.16,
+     "inside": true
+    },
+    {
+     "cutoff": "2009-10",
+     "miss": 0.146,
+     "flatMiss": 0.196,
+     "inside": true
+    },
+    {
+     "cutoff": "2010-01",
+     "miss": 0.162,
+     "flatMiss": 0.393,
+     "inside": true
+    },
+    {
+     "cutoff": "2010-04",
+     "miss": -0.017,
+     "flatMiss": 0.102,
+     "inside": true
+    },
+    {
+     "cutoff": "2010-07",
+     "miss": 0.153,
+     "flatMiss": 0.421,
+     "inside": true
+    },
+    {
+     "cutoff": "2010-10",
+     "miss": 0.042,
+     "flatMiss": 0.05,
+     "inside": true
+    },
+    {
+     "cutoff": "2011-01",
+     "miss": 0.215,
+     "flatMiss": 0.615,
+     "inside": true
+    },
+    {
+     "cutoff": "2011-04",
+     "miss": 0.236,
+     "flatMiss": 0.457,
+     "inside": true
+    },
+    {
+     "cutoff": "2011-07",
+     "miss": 0.178,
+     "flatMiss": 0.296,
+     "inside": true
+    },
+    {
+     "cutoff": "2011-10",
+     "miss": 0.403,
+     "flatMiss": 0.422,
+     "inside": true
+    },
+    {
+     "cutoff": "2012-01",
+     "miss": 0.243,
+     "flatMiss": 0.045,
+     "inside": true
+    },
+    {
+     "cutoff": "2012-04",
+     "miss": 0.101,
+     "flatMiss": 0.216,
+     "inside": true
+    },
+    {
+     "cutoff": "2012-07",
+     "miss": 0.049,
+     "flatMiss": 0.401,
+     "inside": true
+    },
+    {
+     "cutoff": "2012-10",
+     "miss": -0.212,
+     "flatMiss": -0.389,
+     "inside": true
+    },
+    {
+     "cutoff": "2013-01",
+     "miss": 0.047,
+     "flatMiss": 0.501,
+     "inside": true
+    },
+    {
+     "cutoff": "2013-04",
+     "miss": 0.046,
+     "flatMiss": 0.289,
+     "inside": true
+    },
+    {
+     "cutoff": "2013-07",
+     "miss": 0.094,
+     "flatMiss": 0.42,
+     "inside": true
+    },
+    {
+     "cutoff": "2013-10",
+     "miss": 0.258,
+     "flatMiss": 0.423,
+     "inside": true
+    },
+    {
+     "cutoff": "2014-01",
+     "miss": 0.185,
+     "flatMiss": 0.404,
+     "inside": true
+    },
+    {
+     "cutoff": "2014-04",
+     "miss": 0.273,
+     "flatMiss": 0.433,
+     "inside": true
+    },
+    {
+     "cutoff": "2014-07",
+     "miss": 0.238,
+     "flatMiss": 0.625,
+     "inside": true
+    },
+    {
+     "cutoff": "2014-10",
+     "miss": 0.05,
+     "flatMiss": 0.368,
+     "inside": true
+    },
+    {
+     "cutoff": "2015-01",
+     "miss": 0.037,
+     "flatMiss": 0.537,
+     "inside": true
+    },
+    {
+     "cutoff": "2015-04",
+     "miss": -0.013,
+     "flatMiss": 0.47,
+     "inside": true
+    },
+    {
+     "cutoff": "2015-07",
+     "miss": 0.004,
+     "flatMiss": 0.525,
+     "inside": true
+    }
+   ]
+  },
+  {
+   "well": "15/9-F-15 D",
+   "checks": [
+    {
+     "cutoff": "2015-02",
+     "miss": -0.166,
+     "flatMiss": -0.178,
+     "inside": true
+    },
+    {
+     "cutoff": "2015-05",
+     "miss": -0.237,
+     "flatMiss": -0.01,
+     "inside": true
+    },
+    {
+     "cutoff": "2015-08",
+     "miss": -0.357,
+     "flatMiss": -0.226,
+     "inside": false
+    }
+   ]
+  }
+ ]
+}

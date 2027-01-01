@@ -1,0 +1,27 @@
+{
+  "name": "wellwright",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "data": "node scripts/build-data.mjs",
+    "test": "vitest run",
+    "check": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build && cp dist/index.html wellwright.html",
+    "calibrate": "vite build --ssr scripts/calibrate.ts --outDir node_modules/.calibrate --logLevel error && node node_modules/.calibrate/calibrate.js"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "hyparquet": "^1.35.4",
+    "hyparquet-compressors": "^1.1.6",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
+    "write-excel-file": "^4.1.24"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^6.0.2",
+    "read-excel-file": "^9.3.35"
+  }
+}

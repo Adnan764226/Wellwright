@@ -1,0 +1,33 @@
+Volve field, Norwegian North Sea: daily and monthly production and injection by well (Equinor) — standardized (Open Well Data 1.4.1)
+© 2026 Daniel Delgado-Uriarte for the standardization (sole creator of this standardized copy). Open Well Data™.
+
+Licence of this standardized copy: the Equinor Volve data licence (Terms and conditions for licence to data - Volve)
+Full text: https://www.equinor.com/content/dam/statoil/documents/what-we-do/Equinor-HRS-Terms-and-conditions-for-licence-to-data-Volve.pdf
+
+This standardized copy, data included, is distributed under the Equinor terms and conditions for licence to data - Volve (https://www.equinor.com/content/dam/statoil/documents/what-we-do/Equinor-HRS-Terms-and-conditions-for-licence-to-data-Volve.pdf), the terms of the source; the standardization, structure and documentation by the author are offered under the same terms. Open Well Data shares these data under the Equinor terms; Exhibit 1 lists the production data. The files are a format conversion (Parquet) with the original values unchanged. See clause 2.1. Open Well Data adds no Creative Commons licence. The terms allow the data to be used and shared, also for commercial purposes (see clauses 3.1 and 3.3), but not sold (see clause 3.2). When you share it, credit Equinor ASA and the former Volve licence partners, ExxonMobil Exploration & Production Norway AS and Bayerngas Norge AS, and include a notice that refers to the terms, with the link above (see clause 3.3). © 2026 Daniel Delgado-Uriarte for the standardization. Provided as is, without warranty; values reproduced as reported by the source; not affiliated with or endorsed by Equinor or the former Volve licence partners, whose names and trademarks are not used to suggest endorsement. Terms: https://openwelldata.org/terms/
+
+Original data and its licence
+-----------------------------
+The original data is provided under the Equinor terms and conditions for licence to data - Volve at its source (https://www.equinor.com/energy/volve-data-sharing). Licence text: https://www.equinor.com/content/dam/statoil/documents/what-we-do/Equinor-HRS-Terms-and-conditions-for-licence-to-data-Volve.pdf
+
+Attribution required by the source:
+
+Equinor ASA and the former Volve licence partners (ExxonMobil Exploration & Production Norway AS, Bayerngas Norge AS). Volve data village: Volve_Production_data.zip. https://www.equinor.com/energy/volve-data-sharing (Equinor Volve data licence, https://www.equinor.com/content/dam/statoil/documents/what-we-do/Equinor-HRS-Terms-and-conditions-for-licence-to-data-Volve.pdf). Data owners as named in the license.txt of the delivery: Equinor (operator), ExxonMobil (partner), Bayerngas (partner) and Norwegian Petroleum Directorate (NPD).
+
+Note on the licence text of the delivery
+----------------------------------------
+The license.txt in Volve_Production_data.zip names the "Creative Commons Attribution 4.0 International license" with the abbreviation "CC BY NC SA" and links to CC BY-NC-SA 4.0. Open Well Data shares these data under the Equinor terms; Exhibit 1 lists the production data. The files are a format conversion (Parquet) with the original values unchanged. Verbatim, the license.txt says: «Thank you for your interest in the Volve dataset. Equinor hope you find the dataset useful and that you can apply it in an innovative and useful way. Data publisher: Equinor ASA Data owners: Equinor (operator), ExxonMobil (partner), Bayerngas (partner) and Norwegian Petroleum Directorate (NPD) Published via: https://www.equinor.com/ The data is published under Creative Commons Attribution 4.0 International license (CC BY NC SA). (https://creativecommons.org/licenses/by-nc-sa/4.0/) The data shall not be resold. If shared, the data owners shall be attributed.» The same file adds a disclaimer: the data are provided as is and may contain errors and omissions, without warranties, and Equinor and the former Volve licence partners accept no liability for their use. The license.txt is documentation of the delivery, not data, and is not part of this package (as in version 1.4.0).
+
+Provenance records
+------------------
+The provenance records (the .provenance.json files and the owd:provenance, owd:license_note and owd_source_licence keys of the Parquet metadata) give the same Equinor terms, with the same note; in version 1.4.0 they gave CC BY-NC-SA 4.0.
+
+This record holds the production data only; no other part of the Volve data village is in it. Included: the two sheets of Volve production data.xlsx (Daily Production Data and Monthly Production Data), each as a grid of cells. The drilling and real-time data of the Volve data village are not part of this record.
+
+Source file obtained on 5 Nov 2026 (Volve_Production_data.zip; the workbook file is dated 17 Aug 2018 in the zip). This copy reflects the source as it was then.
+
+Changes in version 1.4.1
+------------------------
+Version 1.4.1 is a metadata-only change: the values of the data are identical to version 1.4.0 (same schema, types, number of rows, values and row order, checked column by column). Version 1.4.0 followed the license.txt of the delivery (CC BY-NC-SA 4.0); version 1.4.1 follows the Equinor terms for the Volve Data Village. Files whose sha256 changes, and why: LICENSE, README.md and CITATION.cff (licence texts); SHA256SUMS (the sums of the files that change); data/Volve_production_data/Daily_Production_Data.provenance.json and Monthly_Production_Data.provenance.json (licence fields of the provenance); data/Volve_production_data/Daily_Production_Data.parquet and Monthly_Production_Data.parquet (the same licence fields in the Parquet metadata: owd:provenance, owd:license_note and owd_source_licence; the column data are unchanged).
+
+Changes made to the original data are listed in README.md ("What was changed").
